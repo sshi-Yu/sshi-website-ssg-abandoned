@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --el-color-primary: #225195!important; 
+        --el-fill-color-blank: #ebebeb!important;
+        --el-button-text-color: #225195!important;
+    }
+    body,
+    dl,
+    dt,
+    dd,
+    ol,
+    ul,
+    li,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    pre,
+    form,
+    fieldset,
+    input,
+    textarea,
+    p,
+    blockquote,
+    th,
+    td {
+        margin: 0;
+        padding: 0;
+    }
+    li {
+        list-style: none
+    }
+    
+    img {
+        vertical-align: top;
+        border: none
+    }
+    html,body{
+        height: 100%
+    }
+
+
+}
